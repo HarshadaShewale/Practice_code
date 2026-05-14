@@ -1,0 +1,11 @@
+body{
+      font-family:'Segoe UI', sans-serif;
+}
+
+.ui-header{
+            background: linear-gradient(45deg, #6a11cb, #2575fc) !important ;
+            color:white !important ;
+            border:none !important;
+}
+
+.ui-
